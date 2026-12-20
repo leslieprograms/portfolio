@@ -166,29 +166,31 @@ const experience = [
   {
     title: "Application Development Intern @ Clark County Water Reclamation District",
     date: "June 2026 - Present",
-    desc: `Developed and maintained in-house web applications utilizing C#, ASP.NET Core MVC, and Sql Server Management Studio (SSMS) 
-    to optimize backend workflows and streamline system integration.<br><br>
+    desc: `Developed and maintained in-house web applications using C#, ASP.NET / ASP.NET Core MVC, and Sql Server Management Studio (SSMS) 
+    to improve internal data workflows and connect backend services.<br><br>
 
-    Analyzed complex system architectures and developed backend database solutions to enhance application performance, 
-    reliability, and functionality.<br><br>
+    Debugged existing application logic and wrote reliable SQL queries and database procedures to keep internal tools fast,
+    accurate, and dependable.<br><br>
 
-    Automated system upgrade validation using ServiceNow ATF, reducing a weeks-long manual testing process into days and
-    significantly improving release efficiency.`
+    Automated system upgrade validation using ServiceNow ATF, reducing a weeks-long manual testing process into days and 
+    improving release efficiency.`
   },
   {
     title: "Software Engineer Intern @ Scholarty",
     date: "September 2025 - January 2026",
-    desc: `Engineered full-stack functionalities for a social networking platform, using TypeScript, Node.js, and Express.js, 
-    integrating RESTful APIs for QR code generation and scanning that reduced user connection time by 30%, and implemented 
-    end-to-end tests with Playwright to increase test coverage.<br><br>
+    desc: `Engineered full-stack features for a social networking platform using TypeScript, React, Node.js, and Express.js, 
+    integrating RESTful APIs for QR code generation and scanning that reduced user connection time by 30%.<br><br>
 
-    Architected relational schemas in PostgreSQL and Supabase to support complex organizational workflows and ensure platform 
+    Implemented automated end-to-end tests with PlayWright to catch regressions and expand test coverage across core user
+    flows.<br><br>
+ 
+    Architected relational schemas in PostgreSQL and Supabase to support organizational workflows and ensure platform 
     scalability.`
   },
   {
     title: "Web Developer (Freelance) - Skin Esthetics by L.E,LLC",
     date: "July 2025- October 2025",
-    desc: `Designed and created the official business website to amplify online presence and drive higher client engagement.<br><br>
+    desc: `Designed and developed the official business website to amplify online presence and drive higher client engagement.<br><br>
 
     Prioritized a fully responsive interface and optimized site performance to ensure fast, seamless loading speeds across all
     devices.`
@@ -237,8 +239,6 @@ const observer = new window.IntersectionObserver((entries) => {
 }, { threshold: 0.15 });
 revealEls.forEach(el => observer.observe(el));
 
-// ========== FLOATING BLOBS (background) ==========
-// Already handled in CSS .background-blobs
 
 // ========== REDUCED MOTION ==========
 if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
